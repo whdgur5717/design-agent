@@ -1,0 +1,29 @@
+{
+  "name": "design-engineer",
+  "version": "0.1.0+codex.20260714163541",
+  "description": "Keep project-owned design intent, derived outputs, implementation, and rendered UI synchronized through Codex.",
+  "author": {
+    "name": "jh"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Design Engineer",
+    "shortDescription": "Keep design intent, code, and rendered UI synchronized.",
+    "longDescription": "Design System exposes initialization, source-to-UI work, and read-only conformance Skills that keep project-owned .design sources, generated outputs, implementation, Storybook, tests, and rendered behavior aligned.",
+    "developerName": "jh",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Skills",
+      "Design Systems",
+      "Design Tokens",
+      "Code Generation"
+    ],
+    "defaultPrompt": [
+      "Use $design-system-init to establish this project's design system.",
+      "Use $design-system-work to change design intent or UI and synchronize every affected artifact.",
+      "Use $design-system-check to audit synchronization across design sources, code, and rendered UI."
+    ],
+    "brandColor": "#171717",
+    "screenshots": []
+  }
+}

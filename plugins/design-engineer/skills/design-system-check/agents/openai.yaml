@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design System Check"
+  short_description: "Audit sources, code, and rendered UI"
+  default_prompt: "Use $design-system-check to audit synchronization across design sources, code, and rendered UI."
+policy:
+  allow_implicit_invocation: true

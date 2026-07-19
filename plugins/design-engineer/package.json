@@ -1,0 +1,33 @@
+{
+  "name": "design-engineer-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsdown --config tsdown.config.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && npm run typecheck && npm run test:architecture && npm run test:routing && npm run test:e2e",
+    "test:architecture": "node tests/architecture.mjs",
+    "test:routing": "node tests/routing.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "validate:plugin": "python3 /Users/jh/.codex/skills/.system/plugin-creator/scripts/validate_plugin.py ."
+  },
+  "dependencies": {
+    "@terrazzo/parser": "^2.4.0",
+    "@terrazzo/plugin-css": "^2.4.0",
+    "commander": "^15.0.0",
+    "culori": "^4.0.2",
+    "gray-matter": "^4.0.3",
+    "postcss": "^8.5.19",
+    "valibot": "^1.4.2",
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/culori": "^4.0.1",
+    "@types/node": "^26.1.1",
+    "tailwindcss": "4.3.0",
+    "tsdown": "0.22.2",
+    "tsx": "^4.23.0",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Change and synchronize a reusable Component contract",
+  "skills": ["design-system-work"],
+  "query": "Change our reusable button contract to support the loading behavior required by the current product, then update its implementation and Storybook coverage.",
+  "expected_behavior": [
+    "Selects design-system-work for the complete source-to-rendered change",
+    "Confirms initialization and reads current product and implementation evidence",
+    "Applies the Component classification and external-guidance gates",
+    "Converts guidance into a project-owned contract without copying research provenance or framework narration",
+    "Changes the owning Component source before generated files or implementation",
+    "Updates actual artifact links in Component frontmatter",
+    "Writes tool-independent Verification scenarios for every regressable promise",
+    "Synchronizes layered Component CSS, implementation, Storybook behavior tests, and rendered evidence",
+    "Runs a read-only affected-scope audit after the final change"
+  ],
+  "success_criteria": [
+    "The changed behavior has one active source owner",
+    "No generic variant catalogue or hypothetical options are introduced",
+    "The Component body remains true if the research source or implementation library changes without changing public behavior",
+    "The linked Component CSS target is hash-identical to its source",
+    "Every applicable Verification scenario maps to an assertion or is explicitly unverified",
+    "Validation, project tests, Storybook checks, generate --check, applicable rendered checks, and the final audit pass"
+  ]
+}

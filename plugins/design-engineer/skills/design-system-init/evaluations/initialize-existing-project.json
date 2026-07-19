@@ -1,0 +1,23 @@
+{
+  "name": "Initialize an existing project safely",
+  "skills": ["design-system-init"],
+  "query": "Set up a design system for this existing application and preserve any design sources that are already present.",
+  "expected_behavior": [
+    "Selects design-system-init without requiring the user to name the Skill",
+    "Inspects the project and existing .design sources before scaffolding",
+    "Derives paths, framework, styling, and test mechanics from repository evidence instead of asking the user to choose them",
+    "Preserves existing authored sources",
+    "Authors product context before dependent Foundations",
+    "Registers only reusable Assets, Components, or Patterns demonstrated by the product",
+    "Registers configured Storybook directly and asks only for setup consent when it is absent",
+    "Runs validate, generate, and generate --check before completion"
+  ],
+  "success_criteria": [
+    "No existing authored source is overwritten with generic defaults",
+    ".design/product.md is grounded in inspected product evidence and confirmed decisions",
+    "Required Foundations follow the registered dependency order",
+    "Every generated output reported by the CLI is current",
+    "Every configured project path is an existing discovery root",
+    "The initialization interview contains product and design decisions, not technical implementation preferences"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Audit synchronization without changing intent",
+  "skills": ["design-system-check"],
+  "query": "Check whether the generated tokens, account settings implementation, and rendered states still match our design sources. Do not repair authored intent.",
+  "expected_behavior": [
+    "Selects design-system-check rather than an authoring or implementation Skill",
+    "Defines machine, semantic, implementation, and visual audit scope",
+    "Runs validate and generate --check",
+    "Checks that Component prose contains project contract decisions rather than research or framework narration",
+    "Traces source decisions and Verification scenarios to implementation, executable assertions, and rendered evidence",
+    "Separates CSS copy freshness from cascade, value ownership, and actual consumption",
+    "Reports missing sources or evidence as findings",
+    "Does not change authored intent or UI implementation"
+  ],
+  "success_criteria": [
+    "Every requested category is verified, drifted, missing, or unverified",
+    "Every finding cites inspected evidence",
+    "No unsupported synchronization claim is made",
+    "Remaining drift is assigned to design-system-init or design-system-work"
+  ]
+}

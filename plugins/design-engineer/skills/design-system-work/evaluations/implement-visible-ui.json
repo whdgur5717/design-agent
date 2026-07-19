@@ -1,0 +1,21 @@
+{
+  "name": "Implement visible UI from active sources",
+  "skills": ["design-system-work"],
+  "query": "Implement the account settings panel so it follows this project's existing design system.",
+  "expected_behavior": [
+    "Selects design-system-work without requiring an explicit Skill name",
+    "Reads product, applicable design sources, implementation, and use sites",
+    "Classifies the target as a Component, Pattern, or local implementation",
+    "Changes any missing or stale reusable source inside the same source-first workflow",
+    "Implements through the existing framework and styling boundary",
+    "Maps applicable source promises to executable evidence",
+    "Renders and checks the environments required by applicable sources",
+    "Completes a read-only affected-scope audit after implementation"
+  ],
+  "success_criteria": [
+    "No raw design value or reusable behavior lacks an active source owner",
+    "Implementation checks and generate --check pass",
+    "Rendered evidence covers applicable modes, widths, states, and inputs",
+    "Unavailable visual evidence is reported as unverified and prevents a synchronization-complete claim"
+  ]
+}

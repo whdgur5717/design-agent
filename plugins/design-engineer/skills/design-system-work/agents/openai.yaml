@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design System Work"
+  short_description: "Change sources and synchronize UI artifacts"
+  default_prompt: "Use $design-system-work to change design intent or UI and synchronize every affected artifact."
+policy:
+  allow_implicit_invocation: true

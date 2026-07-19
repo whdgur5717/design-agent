@@ -1,0 +1,6 @@
+interface:
+  display_name: "Design System Init"
+  short_description: "Initialize project-owned design sources"
+  default_prompt: "Use $design-system-init to establish this project’s design-system sources."
+policy:
+  allow_implicit_invocation: true

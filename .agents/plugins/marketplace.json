@@ -1,0 +1,20 @@
+{
+  "name": "design-engineer",
+  "interface": {
+    "displayName": "Design Engineer"
+  },
+  "plugins": [
+    {
+      "name": "design-engineer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/design-engineer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
